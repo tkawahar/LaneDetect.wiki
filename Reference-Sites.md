@@ -1,13 +1,13 @@
-# Firebase Access by Python
+## Firebase Access by Python
 
-## Pyrebase (今はこれを使用)
+### Pyrebase (今はこれを使用)
 
 https://github.com/thisbejim/Pyrebase
 
 * Storage Access
  https://nnsnodnb.hatenablog.jp/entry/firebase-storage-upload-with-python
 
-## Python Firebase
+### Python Firebase
 https://ozgur.github.io/python-firebase/
 
 * CRUD 操作
@@ -15,6 +15,6 @@ https://ozgur.github.io/python-firebase/
 
 <br>
 
-# Firebase REST API
+## Firebase REST API
 
 https://firebase.google.com/docs/database/rest/start
